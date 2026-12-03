@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.115.0](https://github.com/agentclientprotocol/claude-agent-acp/compare/v0.114.0...v0.115.0) (2026-12-03)
+
+
+### Features
+
+* answer _providers/models with the models and the candidates that Claude Code knows ([#1746](https://github.com/agentclientprotocol/claude-agent-acp/issues/1746)) ([871487e](https://github.com/agentclientprotocol/claude-agent-acp/commit/871487e83e05e80a2a32e120d9c18bb33a07d3ae))
+
+
+### Bug Fixes
+
+* keep each record of parallel tool calls in `_session/read` and the subagent load replay ([#1747](https://github.com/agentclientprotocol/claude-agent-acp/issues/1747)) ([75376d1](https://github.com/agentclientprotocol/claude-agent-acp/commit/75376d11d67c08c1b711868cad5dfb0596517ce4))
+
+
+### Performance Improvements
+
+* skip history replay for unchanged session reads ([#1736](https://github.com/agentclientprotocol/claude-agent-acp/issues/1736)) ([5fb2db3](https://github.com/agentclientprotocol/claude-agent-acp/commit/5fb2db36eb637bace51a5d4d301b5bd0d3176477))
+
 ## [0.114.0](https://github.com/agentclientprotocol/claude-agent-acp/compare/v0.113.0...v0.114.0) (2026-12-01)
 
 
